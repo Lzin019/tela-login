@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "tela-login",
-    "slug": "tela-login",
+    "name": "PAGINA-DE-LOGIN",
+    "slug": "PAGINA-DE-LOGIN",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
